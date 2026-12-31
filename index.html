@@ -4,16 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- <meta http-equiv="refresh" content="10"> -->
-    <title>EcoYuva Foundation</title>
+    <title>EcoYuva Foundation | NGO in Jaipur for Youth, Women &amp; Farmers</title>
     <link
       rel="icon"
       href="https://github.com/user-attachments/assets/9c557857-169e-428a-bb44-85bd11f57f65"
       type="image/png"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
     <meta
       name="description"
       content="EcoYuva Foundation - Empowering youth, farmers, and communities through sustainable development, education, agritourism, and environmental conservation in Rajasthan, India."
@@ -100,16 +98,7 @@
     />
     <meta name="apple-mobile-web-app-title" content="EcoYuva Foundation" />
 
-    <!-- Preload critical resources -->
-    <link
-      rel="preload"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-      as="style"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
-    />
+    <!-- Preconnect -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -118,7 +107,55 @@
     />
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
     <link rel="dns-prefetch" href="https://i.ibb.co" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NGO",
+      "@id": "https://ecoyuvafoundation.in/#org",
+      "name": "EcoYuva Foundation",
+      "url": "https://ecoyuvafoundation.in/",
+      "logo": "https://i.ibb.co/B5WSvSnr/image-2025-10-22-00-35-32-removebg-preview.png",
+      "description": "EcoYuva Foundation empowers youth, women, farmers and rural communities through education, sports, skill development, agritourism and environmental conservation in Jaipur, Rajasthan.",
+      "foundingDate": "2025",
+      "founder": {
+        "@type": "Person",
+        "name": "Ajay Barala"
+      },
+      "email": "ecoyuvafoundation@gmail.com",
+      "telephone": [
+        "+91-85293-88024",
+        "+91-94625-30220"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Khejroli",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "areaServed": "Jaipur, Rajasthan",
+      "sameAs": [
+        "https://www.linkedin.com/company/ecoyuva-foundation/",
+        "https://www.instagram.com/ecoyuvafoundation"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ecoyuvafoundation.in/#website",
+      "url": "https://ecoyuvafoundation.in/",
+      "name": "EcoYuva Foundation",
+      "publisher": {
+        "@id": "https://ecoyuvafoundation.in/#org"
+      }
+    }
+  ]
+}
+    </script>
     <style>
+      .page-title { text-align: center; padding: 32px 5% 0; font-size: clamp(1.5rem, 4vw, 2.4rem); color: #2c3e50; }
+      .section .timeline-card h3.timeline-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 8px; color: #2c3e50; }
       * {
         margin: 0;
         padding: 0;
@@ -1958,10 +1995,10 @@
     <!-- Donation Modal -->
     <div class="donation-modal" id="donationModal">
       <div class="donation-content">
-        <button class="close-modal" id="closeModal">&times;</button>
+        <button class="close-modal" aria-label="Close" id="closeModal">&times;</button>
 
         <div class="donation-qr">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://i.ibb.co/99mmVFM3/photo-2025-10-25-15-33-24.jpg"
             alt="Donation QR Code"
           />
@@ -2000,9 +2037,10 @@
     <div class="carousel-container">
       <div class="carousel-track">
         <div class="carousel-slide">
-          <img
+          <img fetchpriority="high"
             src="https://github.com/user-attachments/assets/58465222-fbdf-4543-a054-3705dfcd27df"
             class="carousel-image"
+            alt="Agritourism promotion - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <h2>Agritourism Promotion</h2>
@@ -2017,9 +2055,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/4ab23586-9d4d-4580-9522-739f6fbcd1cb"
             class="carousel-image"
+            alt="Community upliftment - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <h2>Community Upliftment</h2>
@@ -2030,9 +2069,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/2a4fbd29-5e8d-4189-9c90-866070838a9f"
             class="carousel-image"
+            alt="Skill development - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <h2>Skill Development</h2>
@@ -2043,9 +2083,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/e52af4b1-0588-4ee5-956f-b54a9ab41519"
             class="carousel-image"
+            alt="Social awareness - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <h2>Social Awareness</h2>
@@ -2056,9 +2097,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/626aff0a-9701-435d-b623-8ea4da06f44f"
             class="carousel-image"
+            alt="Communities for a sustainable future - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <p>
@@ -2067,9 +2109,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/2fe3726f-2ee2-41f5-81ae-1d4b5ea6ce7e"
             class="carousel-image"
+            alt="Creating opportunities - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <p>
@@ -2078,9 +2121,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/626db59d-ea10-4a55-bae1-a8861848b0ea"
             class="carousel-image"
+            alt="Empowering people - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <p>
@@ -2089,9 +2133,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/828407fb-7f19-47d7-b666-3ecdac90a118"
             class="carousel-image"
+            alt="Young people of EcoYuva - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <p>
@@ -2100,9 +2145,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/24081c74-0749-4fee-8e4c-ce1738700b5c"
             class="carousel-image"
+            alt="Environment, education and empowerment - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <p>
@@ -2111,9 +2157,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/d864badd-024d-4f58-a4f0-e03aefc25b8f"
             class="carousel-image"
+            alt="Building confidence through sports - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <p>
@@ -2121,9 +2168,10 @@
             </p>
           </div>
         </div><div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/21202844-f32e-444c-802d-f9f5133075e3"
             class="carousel-image"
+            alt="Strong bodies and minds through sports - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <p>
@@ -2132,9 +2180,10 @@
           </div>
         </div>
         <div class="carousel-slide">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/d979b9d3-f8ff-4255-a557-55e391253553"
             class="carousel-image"
+            alt="Youth sports, education and leadership - EcoYuva Foundation"
           />
           <div class="carousel-caption fade-up">
             <p>
@@ -2144,10 +2193,10 @@
         </div>
       </div>
 
-      <button class="carousel-nav carousel-prev">
+      <button class="carousel-nav carousel-prev" aria-label="Previous slide">
         <i class="fas fa-chevron-left"></i>
       </button>
-      <button class="carousel-nav carousel-next">
+      <button class="carousel-nav carousel-next" aria-label="Next slide">
         <i class="fas fa-chevron-right"></i>
       </button>
 
@@ -2167,12 +2216,15 @@
       </div>
     </div>
 
+    <main>
+    <h1 class="page-title">EcoYuva Foundation: NGO in Jaipur for Youth, Women &amp; Farmers</h1>
+
     <!-- Sections -->
     <section class="section fade-up" id="about">
       <h2>Knowing EcoYuva Foundation</h2>
       <div class="content-with-image">
         <div class="image-container fade-up">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/c64201eb-a9af-4d06-aa31-7eed47781d59"
             alt="EcoYuva team working together"
           />
@@ -2308,7 +2360,7 @@
           </div>
         </div>
         <div class="image-container right fade-up">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://github.com/user-attachments/assets/21202844-f32e-444c-802d-f9f5133075e3"
             alt="EcoYuva mission in action"
           />
@@ -2335,10 +2387,10 @@
               <div class="timeline-marker"></div>
               <div class="timeline-date">30 Aug, 2025</div>
               <div class="timeline-card">
-                <h2 class="timeline-title">
+                <h3 class="timeline-title">
                   Sarpanch Samwaad
                   <span class="status status-active">Active</span>
-                </h2>
+                </h3>
                 <div class="timeline-desc">
                   <p>TRANSFORMING INDIAN VILLAGES INTO QUALITY VILLAGES</p>
                   <p>Digital platform connecting sarpanches across India...</p>
@@ -2369,10 +2421,10 @@
               <div class="timeline-marker"></div>
               <div class="timeline-date">10 Sep, 2025</div>
               <div class="timeline-card">
-                <h2 class="timeline-title">
+                <h3 class="timeline-title">
                   Mobile App Training For Sarpanchs
                   <span class="status status-active">Active</span>
-                </h2>
+                </h3>
                 <div class="timeline-desc">
                   <p>
                     Training programs to help sarpanches effectively use the
@@ -2407,10 +2459,10 @@
               <div class="timeline-marker"></div>
               <div class="timeline-date">15 sep, 2025</div>
               <div class="timeline-card">
-                <h2 class="timeline-title">
+                <h3 class="timeline-title">
                   FPO Collaboration in Rajasthan
                   <span class="status status-active">Active</span>
-                </h2>
+                </h3>
                 <div class="timeline-desc">
                   <p>
                     Working with Farmer Producer Organizations to enhance
@@ -2449,10 +2501,10 @@
               <div class="timeline-marker"></div>
               <div class="timeline-date">05 Oct, 2025</div>
               <div class="timeline-card">
-                <h2 class="timeline-title">
+                <h3 class="timeline-title">
                   Our Own Project
                   <span class="status status-completed">Ongoing</span>
-                </h2>
+                </h3>
                 <div class="timeline-desc">
                   <p>
                     Focused on Agriculture, Sports and Environment for youth
@@ -2483,10 +2535,10 @@
               <div class="timeline-marker"></div>
               <div class="timeline-date">15 sep, 2025</div>
               <div class="timeline-card">
-                <h2 class="timeline-title">
+                <h3 class="timeline-title">
                   Project Arjun
                   <span class="status status-active">Active</span>
-                </h2>
+                </h3>
                 <div class="timeline-desc">
                   <ul>
                     <li>
@@ -2515,10 +2567,10 @@
               <div class="timeline-marker"></div>
               <div class="timeline-date">05 Feb, 2026</div>
               <div class="timeline-card">
-                <h2 class="timeline-title">
+                <h3 class="timeline-title">
                   Fiberstream
                   <span class="status status-completed">Ongoing</span>
-                </h2>
+                </h3>
                 <div class="timeline-desc">
                   <p>
                     Fiberstream
@@ -2544,10 +2596,10 @@
               <div class="timeline-marker"></div>
               <div class="timeline-date">06 Apr, 2026</div>
               <div class="timeline-card">
-                <h2 class="timeline-title">
+                <h3 class="timeline-title">
                   Women Empowerment & Livelihood Development
                   <span class="status status-completed">Ongoing</span>
-                </h2>
+                </h3>
                 <div class="timeline-desc">
                   <p>
                     Women Empowerment & Livelihood Development
@@ -2597,7 +2649,7 @@
         <div class="desktop-layout">
           <div class="column side-column">
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://github.com/user-attachments/assets/a3e51d7a-9ae0-4985-88b1-07a0e8125fa2"
                 alt="Governance"
               />
@@ -2610,7 +2662,7 @@
               </div>
             </div>
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://i.ibb.co/0jgMCk4T/5.jpg"
                 alt="Innovation"
               />
@@ -2624,7 +2676,7 @@
 
           <div class="column middle-column">
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://github.com/user-attachments/assets/14457e3d-9427-472d-912e-a033a78874e1"
                 alt="Impact"
               />
@@ -2641,7 +2693,7 @@
 
           <div class="column side-column">
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://i.ibb.co/PvNm6V5s/photo-2025-10-25-03-23-01.jpg"
                 alt="Empowerment"
               />
@@ -2655,7 +2707,7 @@
               </div>
             </div>
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://github.com/user-attachments/assets/317b3622-ba5c-4f2b-a7b7-e620fe659b1c"
                 alt="Collaboration"
               />
@@ -2674,7 +2726,7 @@
         <div class="mobile-layout">
           <div class="row-two">
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://i.ibb.co/QvxNWbgH/3.jpg"
                 alt="Governance"
               />
@@ -2687,7 +2739,7 @@
               </div>
             </div>
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://i.ibb.co/0jgMCk4T/5.jpg"
                 alt="Innovation"
               />
@@ -2701,7 +2753,7 @@
 
           <div class="row-full">
             <div class="card fade-up">
-              <img src="https://i.ibb.co/JwGZbdRC/ecoyuva-1.jpg" alt="Impact" />
+              <img loading="lazy" decoding="async" src="https://i.ibb.co/JwGZbdRC/ecoyuva-1.jpg" alt="Impact" />
               <div class="overlay">
                 <i class="fa-solid fa-chart-line"></i>
                 <h3>Scalable Impact</h3>
@@ -2715,7 +2767,7 @@
 
           <div class="row-last">
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://i.ibb.co/RT83YJk0/arjun.jpg"
                 alt="Empowerment"
               />
@@ -2729,7 +2781,7 @@
               </div>
             </div>
             <div class="card fade-up">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://i.ibb.co/Zp7fH16J/9.jpg"
                 alt="Collaboration"
               />
@@ -2758,7 +2810,7 @@
         <div class="profile-carousel-track" id="profile-carousel-track">
           <!-- Profile 1 - Only Ajay Barala -->
           <div class="profile-carousel-card">
-            <img
+            <img loading="lazy" decoding="async"
               src="https://github.com/user-attachments/assets/ebb800f4-2360-4f63-b4ea-d058240caadf"
               alt="Ajay Barala"
               class="profile-image"
@@ -2779,11 +2831,13 @@
             <div class="profile-social-icons">
               <a
                 href="https://www.linkedin.com/company/ecoyuva-foundation/"
+                aria-label="LinkedIn"
                 target="_blank"
                 ><i class="fab fa-linkedin"></i
               ></a>
               <a
                 href="https://www.instagram.com/ecoyuvafoundation"
+                aria-label="Instagram"
                 target="_blank"
                 ><i class="fab fa-instagram"></i
               ></a>
@@ -2828,8 +2882,10 @@
       </div>
     </section>
 
+    </main>
+
     <!-- NEW: Floating Go Up Button -->
-    <button class="go-up-btn" id="goUpBtn">
+    <button class="go-up-btn" aria-label="Back to top" id="goUpBtn">
       <i class="fas fa-chevron-up"></i>
     </button>
 
