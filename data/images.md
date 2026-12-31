@@ -78,7 +78,7 @@ img: 6
 
 ---
 
-<img width="1206" height="1213" alt="5" src="https://github.com/user-attachments/assets/ccc6a152-e37b-445c-8294-f31b703f5a5e" />
+<img width="1206" height="888" alt="5" src="https://github.com/user-attachments/assets/b09493d5-bc58-4351-a33d-781fdf343346" />
 img: 5
 
 ---
